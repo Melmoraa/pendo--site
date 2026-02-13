@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Be My Valentine 💕</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f2;
+            padding-top: 150px;
+        }
+
+        h1 {
+            color: #ff3399;
+        }
+
+        button {
+            font-size: 18px;
+            padding: 10px 20px;
+            margin: 10px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+            background-color: #ff66b2;
+            color: white;
+        }
+
+        #no {
+            background-color: #cccccc;
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+
+<div id="content">
+    <h1>Will you be my Valentine 💖</h1>
+    <button onclick="sayYes()">Yes of course 🥰</button>
+    <button id="no" onclick="moveNo()">No 🙈</button>
+</div>
+
+<script>
+
+function sayYes() {
+    document.getElementById("content").innerHTML =
+        "<h1>You said yes 💕</h1>" +
+        "<p style='font-size:20px;'>I built this for you because I wanted you to feel chosen.</p>" +
+        "<p style='font-size:20px;'>There is a tech girly out here who truly wanted to be your Valentine.</p>" +
+        "<h2>Valentine Wellness Check 💌</h2>" +
+        "<p>Did you poop today on Valentine's 💩</p>" +
+        "<button>Yes</button><button>No</button>" +
+        "<p>Did you drink warm water 💧</p>" +
+        "<button>Yes</button><button>No</button>" +
+        "<p>Did you eat fiber 🥕</p>" +
+        "<button>Yes</button><button>No</button>" +
+        "<p>Would you like a phone call ☎️</p>" +
+        "<button onclick=\"alert('Calling you soon pretty 💕')\">Yes please</button>" +
+        "<button>Maybe later</button>";
+}
+
+function moveNo() {
+    var btn = document.getElementById("no");
+    btn.style.position = "absolute";
+    btn.style.top = Math.random() * window.innerHeight + "px";
+    btn.style.left = Math.random() * window.innerWidth + "px";
+}
+
+</script>
+
+</body>
+</html>
